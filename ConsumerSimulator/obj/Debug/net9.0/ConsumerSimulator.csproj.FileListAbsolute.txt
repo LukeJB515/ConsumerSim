@@ -1,0 +1,14 @@
+C:\Users\lukee\Desktop\Code Projects\ConsumerSim\ConsumerSimulator\ConsumerSimulator\bin\Debug\net9.0\ConsumerSimulator.exe
+C:\Users\lukee\Desktop\Code Projects\ConsumerSim\ConsumerSimulator\ConsumerSimulator\bin\Debug\net9.0\ConsumerSimulator.deps.json
+C:\Users\lukee\Desktop\Code Projects\ConsumerSim\ConsumerSimulator\ConsumerSimulator\bin\Debug\net9.0\ConsumerSimulator.runtimeconfig.json
+C:\Users\lukee\Desktop\Code Projects\ConsumerSim\ConsumerSimulator\ConsumerSimulator\bin\Debug\net9.0\ConsumerSimulator.dll
+C:\Users\lukee\Desktop\Code Projects\ConsumerSim\ConsumerSimulator\ConsumerSimulator\bin\Debug\net9.0\ConsumerSimulator.pdb
+C:\Users\lukee\Desktop\Code Projects\ConsumerSim\ConsumerSimulator\ConsumerSimulator\obj\Debug\net9.0\ConsumerSimulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lukee\Desktop\Code Projects\ConsumerSim\ConsumerSimulator\ConsumerSimulator\obj\Debug\net9.0\ConsumerSimulator.AssemblyInfoInputs.cache
+C:\Users\lukee\Desktop\Code Projects\ConsumerSim\ConsumerSimulator\ConsumerSimulator\obj\Debug\net9.0\ConsumerSimulator.AssemblyInfo.cs
+C:\Users\lukee\Desktop\Code Projects\ConsumerSim\ConsumerSimulator\ConsumerSimulator\obj\Debug\net9.0\ConsumerSimulator.csproj.CoreCompileInputs.cache
+C:\Users\lukee\Desktop\Code Projects\ConsumerSim\ConsumerSimulator\ConsumerSimulator\obj\Debug\net9.0\ConsumerSimulator.dll
+C:\Users\lukee\Desktop\Code Projects\ConsumerSim\ConsumerSimulator\ConsumerSimulator\obj\Debug\net9.0\refint\ConsumerSimulator.dll
+C:\Users\lukee\Desktop\Code Projects\ConsumerSim\ConsumerSimulator\ConsumerSimulator\obj\Debug\net9.0\ConsumerSimulator.pdb
+C:\Users\lukee\Desktop\Code Projects\ConsumerSim\ConsumerSimulator\ConsumerSimulator\obj\Debug\net9.0\ConsumerSimulator.genruntimeconfig.cache
+C:\Users\lukee\Desktop\Code Projects\ConsumerSim\ConsumerSimulator\ConsumerSimulator\obj\Debug\net9.0\ref\ConsumerSimulator.dll
